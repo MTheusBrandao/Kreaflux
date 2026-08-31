@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kreaflux Design System
+   Cores em HSL conforme identidade visual
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 245 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 245 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 245 20% 15%;
+
+    /* Roxo escuro #3C3489 */
+    --primary: 246 45% 37%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Roxo médio #534AB7 */
+    --primary-medium: 245 43% 50%;
+    --primary-medium-foreground: 0 0% 100%;
+
+    /* Destaque #7F77DD */
+    --accent: 245 60% 67%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Bege claro #F1EFE8 */
+    --secondary: 45 25% 93%;
+    --secondary-foreground: 246 45% 37%;
+
+    /* Texto secundário #888780 */
+    --muted: 45 25% 93%;
+    --muted-foreground: 50 4% 52%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 45 15% 88%;
+    --input: 45 15% 88%;
+    --ring: 246 45% 37%;
+
+    --radius: 0.75rem;
+
+    --shadow-soft: 0 4px 24px -8px hsl(246 45% 37% / 0.12);
+    --shadow-card: 0 2px 16px -4px hsl(246 45% 37% / 0.08);
+    --shadow-cta: 0 8px 32px -12px hsl(246 45% 37% / 0.4);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Sans', sans-serif;
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-cta {
+    box-shadow: var(--shadow-cta);
+  }
+
+  .container-custom {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
