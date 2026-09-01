@@ -9,7 +9,7 @@ import petala from "@/assets/portfolio_petala.png";
 const projects = [
   { img: patricia, name: "Patricia Dias Arquitetura", tag: "Arquitetura", desc: "Site institucional para uma arquiteta.", view: "https://patriciadiasarquiteta.com" },
   { img: brecho, name: "Atelier Marisol", tag: "Brechó", desc: "Site para um brechó com peças de alto padrão.", view: "https://lp-curadoria-pvueq.ondigitalocean.app/" },
-  { img: petala, name: "Pétala", tag: "Clinica", desc: "Site para uma clinica de estética.", view: "https://petala.com.br" },
+  { img: petala, name: "Pétala", tag: "Clinica", desc: "Site para uma clinica de estética.", view: "https://demo-clinica-5rccx.ondigitalocean.app/" },
 ];
 
 const Portfolio = () => {
