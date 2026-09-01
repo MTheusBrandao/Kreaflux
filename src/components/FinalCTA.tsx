@@ -24,7 +24,7 @@ const FinalCTA = () => {
             className="bg-background text-primary hover:bg-background/90 shadow-cta"
           >
             <a
-              href="https://wa.me/5561999999999"
+              href="https://wa.me/5561998935322"
               target="_blank"
               rel="noopener noreferrer"
             >

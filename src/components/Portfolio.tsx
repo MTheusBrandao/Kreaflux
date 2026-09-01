@@ -2,14 +2,14 @@ import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { useLocale } from "@/context/LocaleContext";
-import clinica from "@/assets/portfolio-clinica.jpg";
-import cantina from "@/assets/portfolio-cantina.jpg";
-import petshop from "@/assets/portfolio-petshop.jpg";
+import patricia from "@/assets/portfolio_patricia.jpg";
+import brecho from "@/assets/portfolio_brecho.jpg";
+import petala from "@/assets/portfolio_petala.png";
 
 const projects = [
-  { img: clinica, name: "Clínica Vida Plena", tag: "Health", desc: "Institutional website for a dental clinic." },
-  { img: cantina, name: "Cantina do Zé", tag: "Restaurant", desc: "Website with digital menu for an Italian restaurant." },
-  { img: petshop, name: "PetAmor", tag: "Pet Shop", desc: "Website with online booking system for a pet shop." },
+  { img: patricia, name: "Patricia Dias Arquitetura", tag: "Arquitetura", desc: "Site institucional para uma arquiteta.", view: "https://patriciadiasarquiteta.com" },
+  { img: brecho, name: "Atelier Marisol", tag: "Brechó", desc: "Site para um brechó com peças de alto padrão.", view: "https://lp-curadoria-pvueq.ondigitalocean.app/" },
+  { img: petala, name: "Pétala", tag: "Clinica", desc: "Site para uma clinica de estética.", view: "https://petala.com.br" },
 ];
 
 const Portfolio = () => {
@@ -49,6 +49,11 @@ const ProjectCard = ({
 }) => {
   const { t } = useLocale();
   const ref = useReveal<HTMLDivElement>();
+  
+  const handleViewProject = () => {
+    window.open(project.view, "_blank");
+  };
+
   return (
     <article
       ref={ref}
@@ -71,7 +76,7 @@ const ProjectCard = ({
         </span>
         <h3 className="font-display text-lg font-semibold text-foreground">{project.name}</h3>
         <p className="mt-2 text-sm text-muted-foreground flex-1">{project.desc}</p>
-        <Button variant="ghost" size="sm" className="mt-5 self-start text-primary hover:text-primary hover:bg-primary/10 -ml-3">
+        <Button onClick={handleViewProject} variant="ghost" size="sm" className="mt-5 self-start text-primary hover:text-primary hover:bg-primary/10 -ml-3">
           {t.portfolio.view} <ArrowUpRight className="ml-1" />
         </Button>
       </div>
